@@ -1,6 +1,8 @@
-﻿node_modules/
+node_modules/
 .env
+.env.local
 build/
 dist/
 .claude/
 *.log
+.DS_Store
