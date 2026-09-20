@@ -105,9 +105,11 @@ export default function AmazoniaMap() {
             style={{ height:'100%', width:'100%' }}
             zoomControl
           >
+            {/* Tiles do OpenStreetMap: não exigem chave. O basemap escuro da CARTO
+                passou a exigir API key e desenha marca d'água sobre o mapa. */}
             <TileLayer
-              url="https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png"
-              attribution='&copy; <a href="https://carto.com/">CARTO</a> &copy; <a href="https://openstreetmap.org">OSM</a>'
+              url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
+              attribution='&copy; colaboradores do <a href="https://openstreetmap.org">OpenStreetMap</a>'
               maxZoom={19}
             />
             <ScaleControl position="bottomright" imperial={false} />
